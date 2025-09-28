@@ -1,38 +1,101 @@
-.App {
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ff85c1;
+  background-size: cover;
+  font-family: "Press Start 2P", cursive;
+}
+
+
+.td-container {
+  max-width: 450px;
+  margin: 60px auto;
+  background: rgba(255, 255, 255, 0.8); /* panel translúcido */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.td-header {
+  color: #ff5fa2; /* rosa fuerte */
+  margin-bottom: 20px;
+  text-shadow: 2px 2px #000;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.td-input-wrapper {
   display: flex;
-  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.td-input {
+  flex: 1;
+  padding: 12px;
+  font-size: 14px;
+  border: 2px solid #ff5fa2;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  background: #fff0f6;
+  color: #333;
+}
+
+.td-input:focus {
+  border-color: #ff85c1;
+}
+
+.td-btn-agregar {
+  padding: 0 20px;
+  background: #ffd93d; /* amarillo */
+  border: none;
+  color: #222;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+  transition: transform 0.2s;
+}
+
+.td-btn-agregar:hover {
+  background: #ffc300;
+  transform: scale(1.05);
+}
+
+.td-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.td-item {
+  background: #fff;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.td-item span {
+  color: #333;
+}
+
+.td-btn-eliminar {
+  background: #ff5c5c;
+  border: none;
   color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+.td-btn-eliminar:hover {
+  background: #d93636;
+  transform: scale(1.05);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.td-empty-msg {
+  color: #fff;
+  text-shadow: 2px 2px #000;
 }
